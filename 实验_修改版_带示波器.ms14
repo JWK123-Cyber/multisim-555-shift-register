@@ -7987,7 +7987,7 @@ THROTTLE_SPEED:long{1}
 </CIITSymbolComp>
 </Item>
 <Item ID="1141341048" Class="CIITSymbolComp">
-<CIITSymbolComp Class="CIITSymbolComp" instID="0" Stretchable="0" Moveable="1" LabelSelectable="0" Selectable="1" LockedPenColor="0" LockedBrushColor="0" Layer="511" PenColor="0" Hidden="0" Container="0" Type="" ToolTip="" Prompt="" UserDefinedLabelPos="1" LabelPos="0" HorizLabelPos="0" DBComponentSectionName="" DBComponentType="0" OrientationFlip="0" OriginalColor="0" FileDataPackageID="&amp;ASCX_e629278" InstanceRefDes="" IRSection="" IRSectionID="0" ElvisFlags="0" NumSections="1" CiComponent="1503146312">
+<CIITSymbolComp Class="CIITSymbolComp" instID="0" Stretchable="0" Moveable="1" LabelSelectable="0" Selectable="1" LockedPenColor="0" LockedBrushColor="0" Layer="511" PenColor="0" Hidden="0" Container="0" Type="" ToolTip="" Prompt="" UserDefinedLabelPos="1" LabelPos="0" HorizLabelPos="0" DBComponentSectionName="" DBComponentType="0" OrientationFlip="0" OriginalColor="0" FileDataPackageID="&amp;ASCX_e629278" InstanceRefDes="" IRSection="" IRSectionID="0" ElvisFlags="0" NumSections="1" Transformer-M00="1" Transformer-M01="0" Transformer-M10="0" Transformer-M11="1" Transformer-M20="180" Transformer-M21="-216" CiComponent="1503146312">
 <Objects>
 <Item ID="1612852296" Class="CIITSymTextCompName">
 <CIITSymTextCompName Class="CIITSymTextCompName" instID="0" Stretchable="1" Moveable="1" LabelSelectable="1" Selectable="1" LockedPenColor="0" LockedBrushColor="0" Layer="511" Output="&amp;ASCXSC1" PenColor="0" FgColor="0" BgColor="16777215" Font-Height="-12" Font-Width="0" Font-Escapement="0" Font-Orientation="0" Font-Weight="700" Font-Italic="0" Font-Underline="0" Font-StrikeOut="0" Font-CharSet="0" Font-OutPrecision="0" Font-ClipPrecision="0" Font-Quality="0" Font-PitchAndFamily="0" Font-FaceName="&amp;ASCArial" Transformer-M00="1." Transformer-M01="0." Transformer-M10="0." Transformer-M11="1." Transformer-M20="506." Transformer-M21="227." Hidden="0" HorizontalAlign="0" VerticalAlign="0" KeepCurrentFont="0" />
@@ -8101,7 +8101,7 @@ THROTTLE_SPEED:long{1}
 <CODTextComp Class="CODTextComp" instID="0" Stretchable="1" Moveable="1" LabelSelectable="1" Selectable="1" LockedPenColor="0" LockedBrushColor="0" Layer="511" Output="&amp;ASC_" PenColor="0" Font-Height="-7" Font-Width="0" Font-Escapement="0" Font-Orientation="0" Font-Weight="400" Font-Italic="0" Font-Underline="0" Font-StrikeOut="0" Font-CharSet="0" Font-OutPrecision="3" Font-ClipPrecision="2" Font-Quality="1" Font-PitchAndFamily="34" Font-FaceName="&amp;ASCArial" Transformer-M00="1." Transformer-M01="0." Transformer-M10="0." Transformer-M11="1." Transformer-M20="524." Transformer-M21="304." Hidden="0" HorizontalAlign="0" VerticalAlign="0" KeepCurrentFont="0" />
 </Item>
 <Item ID="1141747632" Class="CIITPinSymbolComp">
-<CIITPinSymbolComp Class="CIITPinSymbolComp" instID="0" Stretchable="0" Moveable="1" LabelSelectable="1" Selectable="1" LockedPenColor="0" LockedBrushColor="0" Layer="511" Brush-Style="1" Brush-Hatch="0" PenColor="0" FgColor="0" BgColor="16777215" Font-Height="-13" Font-Width="0" Font-Escapement="0" Font-Orientation="0" Font-Weight="700" Font-Italic="0" Font-Underline="0" Font-StrikeOut="0" Font-CharSet="1" Font-OutPrecision="0" Font-ClipPrecision="0" Font-Quality="0" Font-PitchAndFamily="0" Font-FaceName="&amp;ASCCourier New" Pen-Style="0" Pen-Width="1" Pen-Color="16711680" Transformer-M00="1." Transformer-M01="0." Transformer-M10="0." Transformer-M11="1." Transformer-M20="423." Transformer-M21="198." Hidden="0" Container="0" Type="" ToolTip="" Prompt="" UserDefinedLabelPos="1" LabelPos="0" HorizLabelPos="0" PinName="&amp;ASC1" PinNumber="&amp;ASC##" PinShape="2" ShowName="0" ShowNameUser="2" ShowNumber="0" ShowNumberUser="1" RotationName="0" PositionName="1" RotationNumber="0" PositionNumber="0" OriginalPinNamePositionInSEX="54" OriginalPinNamePositionInSEY="111" PinNumberOrientationInSE="0" PinNameOrientationInSE="0" InternalPin="0" PinNumberLocationside="6154848" PinNameLocationside="655619" PinType="" PortID="603161832">
+<CIITPinSymbolComp Class="CIITPinSymbolComp" instID="0" Stretchable="0" Moveable="1" LabelSelectable="1" Selectable="1" LockedPenColor="0" LockedBrushColor="0" Layer="511" Brush-Style="1" Brush-Hatch="0" PenColor="0" FgColor="0" BgColor="16777215" Font-Height="-13" Font-Width="0" Font-Escapement="0" Font-Orientation="0" Font-Weight="700" Font-Italic="0" Font-Underline="0" Font-StrikeOut="0" Font-CharSet="1" Font-OutPrecision="0" Font-ClipPrecision="0" Font-Quality="0" Font-PitchAndFamily="0" Font-FaceName="&amp;ASCCourier New" Pen-Style="0" Pen-Width="1" Pen-Color="16711680" Transformer-M00="1." Transformer-M01="0." Transformer-M10="0." Transformer-M11="1." Transformer-M20="423." Transformer-M21="198." Hidden="0" Container="0" Type="" ToolTip="" Prompt="" UserDefinedLabelPos="1" LabelPos="0" HorizLabelPos="0" PinName="&amp;ASC1" PinNumber="&amp;ASC##" PinShape="2" ShowName="0" ShowNameUser="2" ShowNumber="0" ShowNumberUser="1" RotationName="0" PositionName="1" RotationNumber="0" PositionNumber="0" OriginalPinNamePositionInSEX="54" OriginalPinNamePositionInSEY="111" PinNumberOrientationInSE="0" PinNameOrientationInSE="0" InternalPin="0" PinNumberLocationside="6154848" PinNameLocationside="655619" PinType="" PortID="1503161832">
 <Objects>
 <Item ID="1607073704" Class="CIITPinConnectorComp">
 <CIITPinConnectorComp Class="CIITPinConnectorComp" instID="0" Stretchable="1" Moveable="1" LabelSelectable="1" Selectable="1" LockedPenColor="0" LockedBrushColor="0" Layer="511" Text="" Internal="0" ptCenterX="54" ptCenterY="126" Mobility="0" PenColor="0" FgColor="0" BgColor="16777215" Pen-Style="0" Pen-Width="1" Pen-Color="16711680" Transformer-M00="1." Transformer-M01="0." Transformer-M10="0." Transformer-M11="1." Transformer-M20="0." Transformer-M21="0." Hidden="0">
@@ -8123,7 +8123,7 @@ THROTTLE_SPEED:long{1}
 </CIITPinSymbolComp>
 </Item>
 <Item ID="1141743320" Class="CIITPinSymbolComp">
-<CIITPinSymbolComp Class="CIITPinSymbolComp" instID="0" Stretchable="0" Moveable="1" LabelSelectable="1" Selectable="1" LockedPenColor="0" LockedBrushColor="0" Layer="511" Brush-Style="1" Brush-Hatch="0" PenColor="0" FgColor="0" BgColor="16777215" Font-Height="-13" Font-Width="0" Font-Escapement="0" Font-Orientation="0" Font-Weight="700" Font-Italic="0" Font-Underline="0" Font-StrikeOut="0" Font-CharSet="1" Font-OutPrecision="0" Font-ClipPrecision="0" Font-Quality="0" Font-PitchAndFamily="0" Font-FaceName="&amp;ASCCourier New" Pen-Style="0" Pen-Width="1" Pen-Color="16711680" Transformer-M00="1." Transformer-M01="0." Transformer-M10="0." Transformer-M11="1." Transformer-M20="423." Transformer-M21="198." Hidden="0" Container="0" Type="" ToolTip="" Prompt="" UserDefinedLabelPos="1" LabelPos="0" HorizLabelPos="0" PinName="&amp;ASC2" PinNumber="&amp;ASC##" PinShape="2" ShowName="0" ShowNameUser="2" ShowNumber="0" ShowNumberUser="1" RotationName="0" PositionName="1" RotationNumber="0" PositionNumber="0" OriginalPinNamePositionInSEX="90" OriginalPinNamePositionInSEY="111" PinNumberOrientationInSE="0" PinNameOrientationInSE="0" InternalPin="0" PinNumberLocationside="6881390" PinNameLocationside="5570592" PinType="" PortID="603148232">
+<CIITPinSymbolComp Class="CIITPinSymbolComp" instID="0" Stretchable="0" Moveable="1" LabelSelectable="1" Selectable="1" LockedPenColor="0" LockedBrushColor="0" Layer="511" Brush-Style="1" Brush-Hatch="0" PenColor="0" FgColor="0" BgColor="16777215" Font-Height="-13" Font-Width="0" Font-Escapement="0" Font-Orientation="0" Font-Weight="700" Font-Italic="0" Font-Underline="0" Font-StrikeOut="0" Font-CharSet="1" Font-OutPrecision="0" Font-ClipPrecision="0" Font-Quality="0" Font-PitchAndFamily="0" Font-FaceName="&amp;ASCCourier New" Pen-Style="0" Pen-Width="1" Pen-Color="16711680" Transformer-M00="1." Transformer-M01="0." Transformer-M10="0." Transformer-M11="1." Transformer-M20="423." Transformer-M21="198." Hidden="0" Container="0" Type="" ToolTip="" Prompt="" UserDefinedLabelPos="1" LabelPos="0" HorizLabelPos="0" PinName="&amp;ASC2" PinNumber="&amp;ASC##" PinShape="2" ShowName="0" ShowNameUser="2" ShowNumber="0" ShowNumberUser="1" RotationName="0" PositionName="1" RotationNumber="0" PositionNumber="0" OriginalPinNamePositionInSEX="90" OriginalPinNamePositionInSEY="111" PinNumberOrientationInSE="0" PinNameOrientationInSE="0" InternalPin="0" PinNumberLocationside="6881390" PinNameLocationside="5570592" PinType="" PortID="1503148232">
 <Objects>
 <Item ID="1607085320" Class="CIITPinConnectorComp">
 <CIITPinConnectorComp Class="CIITPinConnectorComp" instID="0" Stretchable="1" Moveable="1" LabelSelectable="1" Selectable="1" LockedPenColor="0" LockedBrushColor="0" Layer="511" Text="" Internal="0" ptCenterX="90" ptCenterY="126" Mobility="0" PenColor="0" FgColor="0" BgColor="16777215" Pen-Style="0" Pen-Width="1" Pen-Color="16711680" Transformer-M00="1." Transformer-M01="0." Transformer-M10="0." Transformer-M11="1." Transformer-M20="0." Transformer-M21="0." Hidden="0">
@@ -8145,7 +8145,7 @@ THROTTLE_SPEED:long{1}
 </CIITPinSymbolComp>
 </Item>
 <Item ID="1141746848" Class="CIITPinSymbolComp">
-<CIITPinSymbolComp Class="CIITPinSymbolComp" instID="0" Stretchable="0" Moveable="1" LabelSelectable="1" Selectable="1" LockedPenColor="0" LockedBrushColor="0" Layer="511" Brush-Style="1" Brush-Hatch="0" PenColor="0" FgColor="0" BgColor="16777215" Font-Height="-13" Font-Width="0" Font-Escapement="0" Font-Orientation="0" Font-Weight="700" Font-Italic="0" Font-Underline="0" Font-StrikeOut="0" Font-CharSet="1" Font-OutPrecision="0" Font-ClipPrecision="0" Font-Quality="0" Font-PitchAndFamily="0" Font-FaceName="&amp;ASCCourier New" Pen-Style="0" Pen-Width="1" Pen-Color="16711680" Transformer-M00="1." Transformer-M01="0." Transformer-M10="0." Transformer-M11="1." Transformer-M20="423." Transformer-M21="198." Hidden="0" Container="0" Type="" ToolTip="" Prompt="" UserDefinedLabelPos="1" LabelPos="0" HorizLabelPos="0" PinName="&amp;ASC4" PinNumber="&amp;ASC##" PinShape="2" ShowName="0" ShowNameUser="2" ShowNumber="0" ShowNumberUser="1" RotationName="0" PositionName="1" RotationNumber="0" PositionNumber="0" OriginalPinNamePositionInSEX="63" OriginalPinNamePositionInSEY="111" PinNumberOrientationInSE="0" PinNameOrientationInSE="0" InternalPin="0" PinNumberLocationside="160189032" PinNameLocationside="0" PinType="" PortID="603142792">
+<CIITPinSymbolComp Class="CIITPinSymbolComp" instID="0" Stretchable="0" Moveable="1" LabelSelectable="1" Selectable="1" LockedPenColor="0" LockedBrushColor="0" Layer="511" Brush-Style="1" Brush-Hatch="0" PenColor="0" FgColor="0" BgColor="16777215" Font-Height="-13" Font-Width="0" Font-Escapement="0" Font-Orientation="0" Font-Weight="700" Font-Italic="0" Font-Underline="0" Font-StrikeOut="0" Font-CharSet="1" Font-OutPrecision="0" Font-ClipPrecision="0" Font-Quality="0" Font-PitchAndFamily="0" Font-FaceName="&amp;ASCCourier New" Pen-Style="0" Pen-Width="1" Pen-Color="16711680" Transformer-M00="1." Transformer-M01="0." Transformer-M10="0." Transformer-M11="1." Transformer-M20="423." Transformer-M21="198." Hidden="0" Container="0" Type="" ToolTip="" Prompt="" UserDefinedLabelPos="1" LabelPos="0" HorizLabelPos="0" PinName="&amp;ASC4" PinNumber="&amp;ASC##" PinShape="2" ShowName="0" ShowNameUser="2" ShowNumber="0" ShowNumberUser="1" RotationName="0" PositionName="1" RotationNumber="0" PositionNumber="0" OriginalPinNamePositionInSEX="63" OriginalPinNamePositionInSEY="111" PinNumberOrientationInSE="0" PinNameOrientationInSE="0" InternalPin="0" PinNumberLocationside="160189032" PinNameLocationside="0" PinType="" PortID="1503142792">
 <Objects>
 <Item ID="1501902488" Class="CIITPinConnectorComp">
 <CIITPinConnectorComp Class="CIITPinConnectorComp" instID="0" Stretchable="1" Moveable="1" LabelSelectable="1" Selectable="1" LockedPenColor="0" LockedBrushColor="0" Layer="511" Text="" Internal="0" ptCenterX="63" ptCenterY="126" Mobility="0" PenColor="0" FgColor="0" BgColor="16777215" Pen-Style="0" Pen-Width="1" Pen-Color="16711680" Transformer-M00="1." Transformer-M01="0." Transformer-M10="0." Transformer-M11="1." Transformer-M20="0." Transformer-M21="0." Hidden="0">
@@ -8165,7 +8165,7 @@ THROTTLE_SPEED:long{1}
 </CIITPinSymbolComp>
 </Item>
 <Item ID="1141743712" Class="CIITPinSymbolComp">
-<CIITPinSymbolComp Class="CIITPinSymbolComp" instID="0" Stretchable="0" Moveable="1" LabelSelectable="1" Selectable="1" LockedPenColor="0" LockedBrushColor="0" Layer="511" Brush-Style="1" Brush-Hatch="0" PenColor="0" FgColor="0" BgColor="16777215" Font-Height="-13" Font-Width="0" Font-Escapement="0" Font-Orientation="0" Font-Weight="700" Font-Italic="0" Font-Underline="0" Font-StrikeOut="0" Font-CharSet="1" Font-OutPrecision="0" Font-ClipPrecision="0" Font-Quality="0" Font-PitchAndFamily="0" Font-FaceName="&amp;ASCCourier New" Pen-Style="0" Pen-Width="1" Pen-Color="16711680" Transformer-M00="1." Transformer-M01="0." Transformer-M10="0." Transformer-M11="1." Transformer-M20="423." Transformer-M21="198." Hidden="0" Container="0" Type="" ToolTip="" Prompt="" UserDefinedLabelPos="1" LabelPos="0" HorizLabelPos="0" PinName="&amp;ASC3" PinNumber="&amp;ASC##" PinShape="2" ShowName="0" ShowNameUser="2" ShowNumber="0" ShowNumberUser="1" RotationName="0" PositionName="1" RotationNumber="0" PositionNumber="0" OriginalPinNamePositionInSEX="138" OriginalPinNamePositionInSEY="81" PinNumberOrientationInSE="0" PinNameOrientationInSE="0" InternalPin="0" PinNumberLocationside="357816296" PinNameLocationside="357643048" PinType="" PortID="603162312">
+<CIITPinSymbolComp Class="CIITPinSymbolComp" instID="0" Stretchable="0" Moveable="1" LabelSelectable="1" Selectable="1" LockedPenColor="0" LockedBrushColor="0" Layer="511" Brush-Style="1" Brush-Hatch="0" PenColor="0" FgColor="0" BgColor="16777215" Font-Height="-13" Font-Width="0" Font-Escapement="0" Font-Orientation="0" Font-Weight="700" Font-Italic="0" Font-Underline="0" Font-StrikeOut="0" Font-CharSet="1" Font-OutPrecision="0" Font-ClipPrecision="0" Font-Quality="0" Font-PitchAndFamily="0" Font-FaceName="&amp;ASCCourier New" Pen-Style="0" Pen-Width="1" Pen-Color="16711680" Transformer-M00="1." Transformer-M01="0." Transformer-M10="0." Transformer-M11="1." Transformer-M20="423." Transformer-M21="198." Hidden="0" Container="0" Type="" ToolTip="" Prompt="" UserDefinedLabelPos="1" LabelPos="0" HorizLabelPos="0" PinName="&amp;ASC3" PinNumber="&amp;ASC##" PinShape="2" ShowName="0" ShowNameUser="2" ShowNumber="0" ShowNumberUser="1" RotationName="0" PositionName="1" RotationNumber="0" PositionNumber="0" OriginalPinNamePositionInSEX="138" OriginalPinNamePositionInSEY="81" PinNumberOrientationInSE="0" PinNameOrientationInSE="0" InternalPin="0" PinNumberLocationside="357816296" PinNameLocationside="357643048" PinType="" PortID="1503162312">
 <Objects>
 <Item ID="1501904864" Class="CIITPinConnectorComp">
 <CIITPinConnectorComp Class="CIITPinConnectorComp" instID="0" Stretchable="1" Moveable="1" LabelSelectable="1" Selectable="1" LockedPenColor="0" LockedBrushColor="0" Layer="511" Text="" Internal="0" ptCenterX="153" ptCenterY="81" Mobility="0" PenColor="0" FgColor="0" BgColor="16777215" Pen-Style="0" Pen-Width="1" Pen-Color="16711680" Transformer-M00="1." Transformer-M01="0." Transformer-M10="0." Transformer-M11="1." Transformer-M20="0." Transformer-M21="0." Hidden="0">
@@ -8185,7 +8185,7 @@ THROTTLE_SPEED:long{1}
 </CIITPinSymbolComp>
 </Item>
 <Item ID="1141744104" Class="CIITPinSymbolComp">
-<CIITPinSymbolComp Class="CIITPinSymbolComp" instID="0" Stretchable="0" Moveable="1" LabelSelectable="1" Selectable="1" LockedPenColor="0" LockedBrushColor="0" Layer="511" Brush-Style="1" Brush-Hatch="0" PenColor="0" FgColor="0" BgColor="16777215" Font-Height="-13" Font-Width="0" Font-Escapement="0" Font-Orientation="0" Font-Weight="700" Font-Italic="0" Font-Underline="0" Font-StrikeOut="0" Font-CharSet="1" Font-OutPrecision="0" Font-ClipPrecision="0" Font-Quality="0" Font-PitchAndFamily="0" Font-FaceName="&amp;ASCCourier New" Pen-Style="0" Pen-Width="1" Pen-Color="16711680" Transformer-M00="1." Transformer-M01="0." Transformer-M10="0." Transformer-M11="1." Transformer-M20="423." Transformer-M21="198." Hidden="0" Container="0" Type="" ToolTip="" Prompt="" UserDefinedLabelPos="1" LabelPos="0" HorizLabelPos="0" PinName="&amp;ASC5" PinNumber="&amp;ASC##" PinShape="2" ShowName="0" ShowNameUser="2" ShowNumber="0" ShowNumberUser="1" RotationName="0" PositionName="1" RotationNumber="0" PositionNumber="0" OriginalPinNamePositionInSEX="99" OriginalPinNamePositionInSEY="111" PinNumberOrientationInSE="0" PinNameOrientationInSE="0" InternalPin="0" PinNumberLocationside="0" PinNameLocationside="0" PinType="" PortID="603164872">
+<CIITPinSymbolComp Class="CIITPinSymbolComp" instID="0" Stretchable="0" Moveable="1" LabelSelectable="1" Selectable="1" LockedPenColor="0" LockedBrushColor="0" Layer="511" Brush-Style="1" Brush-Hatch="0" PenColor="0" FgColor="0" BgColor="16777215" Font-Height="-13" Font-Width="0" Font-Escapement="0" Font-Orientation="0" Font-Weight="700" Font-Italic="0" Font-Underline="0" Font-StrikeOut="0" Font-CharSet="1" Font-OutPrecision="0" Font-ClipPrecision="0" Font-Quality="0" Font-PitchAndFamily="0" Font-FaceName="&amp;ASCCourier New" Pen-Style="0" Pen-Width="1" Pen-Color="16711680" Transformer-M00="1." Transformer-M01="0." Transformer-M10="0." Transformer-M11="1." Transformer-M20="423." Transformer-M21="198." Hidden="0" Container="0" Type="" ToolTip="" Prompt="" UserDefinedLabelPos="1" LabelPos="0" HorizLabelPos="0" PinName="&amp;ASC5" PinNumber="&amp;ASC##" PinShape="2" ShowName="0" ShowNameUser="2" ShowNumber="0" ShowNumberUser="1" RotationName="0" PositionName="1" RotationNumber="0" PositionNumber="0" OriginalPinNamePositionInSEX="99" OriginalPinNamePositionInSEY="111" PinNumberOrientationInSE="0" PinNameOrientationInSE="0" InternalPin="0" PinNumberLocationside="0" PinNameLocationside="0" PinType="" PortID="1503164872">
 <Objects>
 <Item ID="1501913576" Class="CIITPinConnectorComp">
 <CIITPinConnectorComp Class="CIITPinConnectorComp" instID="0" Stretchable="1" Moveable="1" LabelSelectable="1" Selectable="1" LockedPenColor="0" LockedBrushColor="0" Layer="511" Text="" Internal="0" ptCenterX="99" ptCenterY="126" Mobility="0" PenColor="0" FgColor="0" BgColor="16777215" Pen-Style="0" Pen-Width="1" Pen-Color="16711680" Transformer-M00="1." Transformer-M01="0." Transformer-M10="0." Transformer-M11="1." Transformer-M20="0." Transformer-M21="0." Hidden="0">
@@ -8205,7 +8205,7 @@ THROTTLE_SPEED:long{1}
 </CIITPinSymbolComp>
 </Item>
 <Item ID="1141749592" Class="CIITPinSymbolComp">
-<CIITPinSymbolComp Class="CIITPinSymbolComp" instID="0" Stretchable="0" Moveable="1" LabelSelectable="1" Selectable="1" LockedPenColor="0" LockedBrushColor="0" Layer="511" Brush-Style="1" Brush-Hatch="0" PenColor="0" FgColor="0" BgColor="16777215" Font-Height="-13" Font-Width="0" Font-Escapement="0" Font-Orientation="0" Font-Weight="700" Font-Italic="0" Font-Underline="0" Font-StrikeOut="0" Font-CharSet="1" Font-OutPrecision="0" Font-ClipPrecision="0" Font-Quality="0" Font-PitchAndFamily="0" Font-FaceName="&amp;ASCCourier New" Pen-Style="0" Pen-Width="1" Pen-Color="16711680" Transformer-M00="1." Transformer-M01="0." Transformer-M10="0." Transformer-M11="1." Transformer-M20="423." Transformer-M21="198." Hidden="0" Container="0" Type="" ToolTip="" Prompt="" UserDefinedLabelPos="1" LabelPos="0" HorizLabelPos="0" PinName="&amp;ASC6" PinNumber="&amp;ASC##" PinShape="2" ShowName="0" ShowNameUser="2" ShowNumber="0" ShowNumberUser="1" RotationName="0" PositionName="1" RotationNumber="0" PositionNumber="0" OriginalPinNamePositionInSEX="138" OriginalPinNamePositionInSEY="90" PinNumberOrientationInSE="0" PinNameOrientationInSE="0" InternalPin="0" PinNumberLocationside="19333536" PinNameLocationside="786435" PinType="" PortID="603166312">
+<CIITPinSymbolComp Class="CIITPinSymbolComp" instID="0" Stretchable="0" Moveable="1" LabelSelectable="1" Selectable="1" LockedPenColor="0" LockedBrushColor="0" Layer="511" Brush-Style="1" Brush-Hatch="0" PenColor="0" FgColor="0" BgColor="16777215" Font-Height="-13" Font-Width="0" Font-Escapement="0" Font-Orientation="0" Font-Weight="700" Font-Italic="0" Font-Underline="0" Font-StrikeOut="0" Font-CharSet="1" Font-OutPrecision="0" Font-ClipPrecision="0" Font-Quality="0" Font-PitchAndFamily="0" Font-FaceName="&amp;ASCCourier New" Pen-Style="0" Pen-Width="1" Pen-Color="16711680" Transformer-M00="1." Transformer-M01="0." Transformer-M10="0." Transformer-M11="1." Transformer-M20="423." Transformer-M21="198." Hidden="0" Container="0" Type="" ToolTip="" Prompt="" UserDefinedLabelPos="1" LabelPos="0" HorizLabelPos="0" PinName="&amp;ASC6" PinNumber="&amp;ASC##" PinShape="2" ShowName="0" ShowNameUser="2" ShowNumber="0" ShowNumberUser="1" RotationName="0" PositionName="1" RotationNumber="0" PositionNumber="0" OriginalPinNamePositionInSEX="138" OriginalPinNamePositionInSEY="90" PinNumberOrientationInSE="0" PinNameOrientationInSE="0" InternalPin="0" PinNumberLocationside="19333536" PinNameLocationside="786435" PinType="" PortID="1503166312">
 <Objects>
 <Item ID="1501901696" Class="CIITPinConnectorComp">
 <CIITPinConnectorComp Class="CIITPinConnectorComp" instID="0" Stretchable="1" Moveable="1" LabelSelectable="1" Selectable="1" LockedPenColor="0" LockedBrushColor="0" Layer="511" Text="" Internal="0" ptCenterX="153" ptCenterY="90" Mobility="0" PenColor="0" FgColor="0" BgColor="16777215" Pen-Style="0" Pen-Width="1" Pen-Color="16711680" Transformer-M00="1." Transformer-M01="0." Transformer-M10="0." Transformer-M11="1." Transformer-M20="0." Transformer-M21="0." Hidden="0">
@@ -10072,7 +10072,7 @@ THROTTLE_SPEED:long{1}
 <ConnectList>
 <Item ID="300934560" Class="CODPinComp"/>
 <Item ID="300932976" Class="CODPinComp"/>
-<Item ID="300934736" Class="CODPinComp"/>
+<Item ID="1910000112" Class="CODPinComp"/>
 </ConnectList>
 </CODPinComp>
 </Item>
@@ -10178,9 +10178,7 @@ THROTTLE_SPEED:long{1}
 <ElectricalObject HiddenName="0">
 <ModifierInfo/>
 </ElectricalObject>
-<ConnectList>
-<Item ID="300932624" Class="CODPinComp"/>
-</ConnectList>
+<ConnectList/>
 </CIITPinConnectorComp>
 </Item>
 <Item ID="300531896" Class="CIITPinSymTextCompName">
@@ -10212,21 +10210,7 @@ THROTTLE_SPEED:long{1}
 <HiddenPins/>
 </CIITSymbolComp>
 </Item>
-<Item ID="300895048" Class="CIITLinkComp">
-<CIITLinkComp Class="CIITLinkComp" instID="0" Stretchable="1" Moveable="1" LabelSelectable="1" Selectable="1" LockedPenColor="0" LockedBrushColor="0" Layer="511" ArrowAtSource="0" ArrowAtTarget="0" LineHidden="0" PenColor="255" FgColor="0" BgColor="16777215" Pen-Style="0" Pen-Width="1" Pen-Color="255" Hidden="0" ShowWhenNetSet="0" Connect1="300934736" Connect2="300932624" IsElvisHiddenWireFlags="0" Node="131502392" NodeText="300750224">
-<Points>
-<Item X="522" Y="666"/>
-<Item X="414" Y="666"/>
-</Points>
-<ElectricalObject HiddenName="0">
-<ModifierInfo>
-<Element NetModifier="&amp;ASCNI_EWB_NET_AUTONAMED">
-<Item Value="" Guid="{288C91E7-08F7-48CA-A7FC-A0861B6F82D0}"/>
-</Element>
-</ModifierInfo>
-</ElectricalObject>
-</CIITLinkComp>
-</Item>
+
 <Item ID="300750224" Class="CODNodeTextComp">
 <CODNodeTextComp Class="CODNodeTextComp" instID="0" Stretchable="0" Moveable="1" LabelSelectable="1" Selectable="1" LockedPenColor="0" LockedBrushColor="0" Layer="511" Output="" PenColor="255" FgColor="0" BgColor="16777215" Font-Height="-13" Font-Width="0" Font-Escapement="0" Font-Orientation="0" Font-Weight="700" Font-Italic="0" Font-Underline="0" Font-StrikeOut="0" Font-CharSet="0" Font-OutPrecision="3" Font-ClipPrecision="2" Font-Quality="1" Font-PitchAndFamily="34" Font-FaceName="&amp;ASCArial" Transformer-M00="1" Transformer-M01="0" Transformer-M10="0" Transformer-M11="1" Transformer-M20="525" Transformer-M21="662" Hidden="0" HorizontalAlign="0" VerticalAlign="0" KeepCurrentFont="0">
 <Links>
@@ -10234,7 +10218,7 @@ THROTTLE_SPEED:long{1}
 <Item ID="300894832" Class="CIITLinkComp"/>
 <Item ID="300894616" Class="CIITLinkComp"/>
 <Item ID="300893536" Class="CIITLinkComp"/>
-<Item ID="300895048" Class="CIITLinkComp"/>
+<Item ID="1910000113" Class="CIITLinkComp"/>
 </Links>
 </CODNodeTextComp>
 </Item>
@@ -10273,9 +10257,7 @@ THROTTLE_SPEED:long{1}
 <ElectricalObject HiddenName="0">
 <ModifierInfo/>
 </ElectricalObject>
-<ConnectList>
-<Item ID="300928048" Class="CODPinComp"/>
-</ConnectList>
+<ConnectList/>
 </CIITPinConnectorComp>
 </Item>
 <Item ID="300532040" Class="CIITPinSymTextCompName">
@@ -12594,7 +12576,9 @@ THROTTLE_SPEED:long{1}
 <ElectricalObject HiddenName="0">
 <ModifierInfo/>
 </ElectricalObject>
-<ConnectList/>
+<ConnectList>
+<Item ID="1910000101" Class="CODPinComp" />
+</ConnectList>
 </CIITPinConnectorComp>
 </Item>
 <Item ID="300515984" Class="CIITPinSymTextCompName">
@@ -12620,7 +12604,9 @@ THROTTLE_SPEED:long{1}
 <ElectricalObject HiddenName="0">
 <ModifierInfo/>
 </ElectricalObject>
-<ConnectList/>
+<ConnectList>
+<Item ID="1910000111" Class="CODPinComp" />
+</ConnectList>
 </CIITPinConnectorComp>
 </Item>
 <Item ID="300514976" Class="CIITPinSymTextCompName">
@@ -12646,7 +12632,9 @@ THROTTLE_SPEED:long{1}
 <ElectricalObject HiddenName="0">
 <ModifierInfo/>
 </ElectricalObject>
-<ConnectList/>
+<ConnectList>
+<Item ID="1910000121" Class="CODPinComp" />
+</ConnectList>
 </CIITPinConnectorComp>
 </Item>
 <Item ID="300514832" Class="CIITPinSymTextCompName">
@@ -14061,27 +14049,13 @@ THROTTLE_SPEED:long{1}
 <ModifierInfo/>
 </ElectricalObject>
 <ConnectList>
-<Item ID="300960792" Class="CODPinComp"/>
 <Item ID="300960616" Class="CODPinComp"/>
 <Item ID="300956744" Class="CODPinComp"/>
+<Item ID="1910000122" Class="CODPinComp"/>
 </ConnectList>
 </CODPinComp>
 </Item>
-<Item ID="300891376" Class="CIITLinkComp">
-<CIITLinkComp Class="CIITLinkComp" instID="0" Stretchable="1" Moveable="1" LabelSelectable="1" Selectable="1" LockedPenColor="0" LockedBrushColor="0" Layer="511" ArrowAtSource="0" ArrowAtTarget="0" LineHidden="0" PenColor="255" FgColor="0" BgColor="16777215" Pen-Style="0" Pen-Width="1" Pen-Color="255" Hidden="0" ShowWhenNetSet="0" Connect1="300960792" Connect2="300928048" IsElvisHiddenWireFlags="0" Node="300518216" NodeText="300752304">
-<Points>
-<Item X="522" Y="855"/>
-<Item X="495" Y="855"/>
-</Points>
-<ElectricalObject HiddenName="0">
-<ModifierInfo>
-<Element NetModifier="&amp;ASCNI_EWB_NET_AUTONAMED">
-<Item Value="" Guid="{DF6A28D0-D19B-498C-9FD5-A683719BC23F}"/>
-</Element>
-</ModifierInfo>
-</ElectricalObject>
-</CIITLinkComp>
-</Item>
+
 <Item ID="300896128" Class="CIITLinkComp">
 <CIITLinkComp Class="CIITLinkComp" instID="0" Stretchable="1" Moveable="1" LabelSelectable="1" Selectable="1" LockedPenColor="0" LockedBrushColor="0" Layer="511" ArrowAtSource="0" ArrowAtTarget="0" LineHidden="0" PenColor="255" FgColor="0" BgColor="16777215" Pen-Style="0" Pen-Width="1" Pen-Color="255" Hidden="0" ShowWhenNetSet="0" Connect1="300886320" Connect2="300960616" IsElvisHiddenWireFlags="0" Node="300518216" NodeText="300752304">
 <Points>
@@ -14204,10 +14178,10 @@ THROTTLE_SPEED:long{1}
 <Item ID="300890296" Class="CIITLinkComp"/>
 <Item ID="300891592" Class="CIITLinkComp"/>
 <Item ID="300890080" Class="CIITLinkComp"/>
-<Item ID="300891376" Class="CIITLinkComp"/>
 <Item ID="300896128" Class="CIITLinkComp"/>
 <Item ID="300894184" Class="CIITLinkComp"/>
 <Item ID="300893104" Class="CIITLinkComp"/>
+<Item ID="1910000123" Class="CIITLinkComp"/>
 </Links>
 </CODNodeTextComp>
 </Item>
@@ -14288,9 +14262,7 @@ THROTTLE_SPEED:long{1}
 <ElectricalObject HiddenName="0">
 <ModifierInfo/>
 </ElectricalObject>
-<ConnectList>
-<Item ID="300956920" Class="CODPinComp"/>
-</ConnectList>
+<ConnectList/>
 </CIITPinConnectorComp>
 </Item>
 <Item ID="297996560" Class="CIITPinSymTextCompName">
@@ -14661,27 +14633,13 @@ THROTTLE_SPEED:long{1}
 <ModifierInfo/>
 </ElectricalObject>
 <ConnectList>
-<Item ID="300959912" Class="CODPinComp"/>
 <Item ID="300959208" Class="CODPinComp"/>
 <Item ID="300957096" Class="CODPinComp"/>
+<Item ID="1910000102" Class="CODPinComp"/>
 </ConnectList>
 </CODPinComp>
 </Item>
-<Item ID="300978776" Class="CIITLinkComp">
-<CIITLinkComp Class="CIITLinkComp" instID="0" Stretchable="1" Moveable="1" LabelSelectable="1" Selectable="1" LockedPenColor="0" LockedBrushColor="0" Layer="511" ArrowAtSource="0" ArrowAtTarget="0" LineHidden="0" PenColor="255" FgColor="0" BgColor="16777215" Pen-Style="0" Pen-Width="1" Pen-Color="255" Hidden="0" ShowWhenNetSet="0" Connect1="300956920" Connect2="300959912" IsElvisHiddenWireFlags="0" Node="300517784" NodeText="300752616">
-<Points>
-<Item X="234" Y="198"/>
-<Item X="288" Y="198"/>
-</Points>
-<ElectricalObject HiddenName="0">
-<ModifierInfo>
-<Element NetModifier="&amp;ASCNI_EWB_NET_AUTONAMED">
-<Item Value="" Guid="{41B24CF6-FD9F-4314-B708-BB79AF0B637C}"/>
-</Element>
-</ModifierInfo>
-</ElectricalObject>
-</CIITLinkComp>
-</Item>
+
 <Item ID="300976184" Class="CIITLinkComp">
 <CIITLinkComp Class="CIITLinkComp" instID="0" Stretchable="1" Moveable="1" LabelSelectable="1" Selectable="1" LockedPenColor="0" LockedBrushColor="0" Layer="511" ArrowAtSource="0" ArrowAtTarget="0" LineHidden="0" PenColor="255" FgColor="0" BgColor="16777215" Pen-Style="0" Pen-Width="1" Pen-Color="255" Hidden="0" ShowWhenNetSet="0" Connect1="300959208" Connect2="300956568" IsElvisHiddenWireFlags="0" Node="300517784" NodeText="300752616">
 <Points>
@@ -14880,6 +14838,7 @@ THROTTLE_SPEED:long{1}
 <Item ID="300962376" Class="CODPinComp"/>
 <Item ID="300961848" Class="CODPinComp"/>
 <Item ID="300962552" Class="CODPinComp"/>
+<Item ID="1910000001" Class="CODPinComp"/>
 </ConnectList>
 </CODPinComp>
 </Item>
@@ -14936,10 +14895,11 @@ THROTTLE_SPEED:long{1}
 <Item ID="300973808" Class="CIITLinkComp"/>
 <Item ID="300975320" Class="CIITLinkComp"/>
 <Item ID="300977264" Class="CIITLinkComp"/>
-<Item ID="300978776" Class="CIITLinkComp"/>
 <Item ID="300976184" Class="CIITLinkComp"/>
 <Item ID="300975104" Class="CIITLinkComp"/>
 <Item ID="300979208" Class="CIITLinkComp"/>
+<Item ID="1910000002" Class="CIITLinkComp"/>
+<Item ID="1910000103" Class="CIITLinkComp"/>
 </Links>
 </CODNodeTextComp>
 </Item>
@@ -15357,12 +15317,10 @@ THROTTLE_SPEED:long{1}
 </CIITLinkComp>
 </Item>
 <Item ID="300985904" Class="CIITLinkComp">
-<CIITLinkComp Class="CIITLinkComp" instID="0" Stretchable="1" Moveable="1" LabelSelectable="1" Selectable="1" LockedPenColor="0" LockedBrushColor="0" Layer="511" ArrowAtSource="0" ArrowAtTarget="0" LineHidden="0" PenColor="255" FgColor="0" BgColor="16777215" Pen-Style="0" Pen-Width="1" Pen-Color="255" Hidden="0" ShowWhenNetSet="0" Connect1="300957624" Connect2="301013016" IsElvisHiddenWireFlags="0" Node="300517496" NodeText="300750536">
+<CIITLinkComp Class="CIITLinkComp" instID="0" Stretchable="1" Moveable="1" LabelSelectable="1" Selectable="1" LockedPenColor="0" LockedBrushColor="0" Layer="511" ArrowAtSource="0" ArrowAtTarget="0" LineHidden="0" PenColor="255" FgColor="0" BgColor="16777215" Pen-Style="0" Pen-Width="1" Pen-Color="255" Hidden="0" ShowWhenNetSet="0" Connect1="300957624" Connect2="1910000003" IsElvisHiddenWireFlags="0" Node="300517496" NodeText="300750536">
 <Points>
 <Item X="1089" Y="657"/>
-<Item X="846" Y="657"/>
-<Item X="846" Y="630"/>
-<Item X="594" Y="630"/>
+<Item X="1071" Y="657"/>
 </Points>
 <ElectricalObject HiddenName="0">
 <ModifierInfo>
@@ -15379,8 +15337,126 @@ THROTTLE_SPEED:long{1}
 <Item ID="300975968" Class="CIITLinkComp"/>
 <Item ID="300977696" Class="CIITLinkComp"/>
 <Item ID="300985904" Class="CIITLinkComp"/>
+<Item ID="1910000007" Class="CIITLinkComp"/>
+<Item ID="1910000008" Class="CIITLinkComp"/>
 </Links>
 </CODNodeTextComp>
+</Item>
+<Item ID="1910000002" Class="CIITLinkComp">
+<CIITLinkComp Class="CIITLinkComp" instID="0" Stretchable="1" Moveable="1" LabelSelectable="1" Selectable="1" LockedPenColor="0" LockedBrushColor="0" Layer="511" ArrowAtSource="0" ArrowAtTarget="0" LineHidden="0" PenColor="255" FgColor="0" BgColor="16777215" Pen-Style="0" Pen-Width="1" Pen-Color="255" Hidden="0" ShowWhenNetSet="0" Connect1="1607073968" Connect2="1910000001" IsElvisHiddenWireFlags="0" Node="300517784" NodeText="300752616">
+<Points>
+<Item X="657" Y="108"/>
+<Item X="657" Y="243"/>
+</Points>
+<ElectricalObject HiddenName="0">
+<ModifierInfo>
+<Element NetModifier="&amp;ASCNI_EWB_NET_AUTONAMED">
+<Item Value="" Guid="{E35216BD-CDEE-4728-8395-44AD357531EA}"/>
+</Element>
+</ModifierInfo>
+</ElectricalObject>
+</CIITLinkComp>
+</Item>
+<Item ID="1910000005" Class="CODPinComp">
+<CODPinComp Class="CODPinComp" instID="0" Stretchable="1" Moveable="1" LabelSelectable="1" Selectable="1" LockedPenColor="0" LockedBrushColor="0" Layer="511" Text="" Internal="0" CenterX="1071" CenterY="657" Mobility="0" PenColor="255" Pen-Style="0" Pen-Width="1" Pen-Color="255" Hidden="0">
+<ElectricalObject HiddenName="0">
+<ModifierInfo/>
+</ElectricalObject>
+<ConnectList>
+<Item ID="1910000003" Class="CODPinComp"/>
+<Item ID="1910000004" Class="CODPinComp"/>
+<Item ID="1910000006" Class="CODPinComp"/>
+</ConnectList>
+</CODPinComp>
+</Item>
+<Item ID="1910000007" Class="CIITLinkComp">
+<CIITLinkComp Class="CIITLinkComp" instID="0" Stretchable="1" Moveable="1" LabelSelectable="1" Selectable="1" LockedPenColor="0" LockedBrushColor="0" Layer="511" ArrowAtSource="0" ArrowAtTarget="0" LineHidden="0" PenColor="255" FgColor="0" BgColor="16777215" Pen-Style="0" Pen-Width="1" Pen-Color="255" Hidden="0" ShowWhenNetSet="0" Connect1="1607092184" Connect2="1910000006" IsElvisHiddenWireFlags="0" Node="300517496" NodeText="300750536">
+<Points>
+<Item X="693" Y="108"/>
+<Item X="693" Y="126"/>
+<Item X="1071" Y="126"/>
+<Item X="1071" Y="657"/>
+</Points>
+<ElectricalObject HiddenName="0">
+<ModifierInfo>
+<Element NetModifier="&amp;ASCNI_EWB_NET_AUTONAMED">
+<Item Value="" Guid="{E0553CD2-729E-43D2-81C6-50BC15946148}"/>
+</Element>
+</ModifierInfo>
+</ElectricalObject>
+</CIITLinkComp>
+</Item>
+<Item ID="1910000008" Class="CIITLinkComp">
+<CIITLinkComp Class="CIITLinkComp" instID="0" Stretchable="1" Moveable="1" LabelSelectable="1" Selectable="1" LockedPenColor="0" LockedBrushColor="0" Layer="511" ArrowAtSource="0" ArrowAtTarget="0" LineHidden="0" PenColor="255" FgColor="0" BgColor="16777215" Pen-Style="0" Pen-Width="1" Pen-Color="255" Hidden="0" ShowWhenNetSet="0" Connect1="1910000004" Connect2="301013016" IsElvisHiddenWireFlags="0" Node="300517496" NodeText="300750536">
+<Points>
+<Item X="1071" Y="657"/>
+<Item X="846" Y="657"/>
+<Item X="846" Y="630"/>
+<Item X="594" Y="630"/>
+</Points>
+<ElectricalObject HiddenName="0">
+<ModifierInfo>
+<Element NetModifier="&amp;ASCNI_EWB_NET_AUTONAMED">
+<Item Value="" Guid="{86BB7642-8D41-4301-AF83-F781C9F38157}"/>
+</Element>
+</ModifierInfo>
+</ElectricalObject>
+</CIITLinkComp>
+</Item>
+<Item ID="1910000103" Class="CIITLinkComp">
+<CIITLinkComp Class="CIITLinkComp" instID="0" Stretchable="1" Moveable="1" LabelSelectable="1" Selectable="1" LockedPenColor="0" LockedBrushColor="0" Layer="511" ArrowAtSource="0" ArrowAtTarget="0" LineHidden="0" PenColor="255" FgColor="0" BgColor="16777215" Pen-Style="0" Pen-Width="1" Pen-Color="255" Hidden="0" ShowWhenNetSet="0" Connect1="1910000101" Connect2="1910000102" IsElvisHiddenWireFlags="0" Node="300517784" NodeText="300752616">
+<Points>
+<Item X="189" Y="387"/>
+<Item X="246" Y="387"/>
+<Item X="246" Y="198"/>
+<Item X="288" Y="198"/>
+</Points>
+<ElectricalObject HiddenName="0">
+<ModifierInfo>
+<Element NetModifier="&amp;ASCNI_EWB_NET_AUTONAMED">
+<Item Value="" Guid="{3CC0AC24-EB02-4D47-8998-AF39A3DE2797}"/>
+</Element>
+</ModifierInfo>
+</ElectricalObject>
+</CIITLinkComp>
+</Item>
+<Item ID="1910000113" Class="CIITLinkComp">
+<CIITLinkComp Class="CIITLinkComp" instID="0" Stretchable="1" Moveable="1" LabelSelectable="1" Selectable="1" LockedPenColor="0" LockedBrushColor="0" Layer="511" ArrowAtSource="0" ArrowAtTarget="0" LineHidden="0" PenColor="255" FgColor="0" BgColor="16777215" Pen-Style="0" Pen-Width="1" Pen-Color="255" Hidden="0" ShowWhenNetSet="0" Connect1="1910000111" Connect2="1910000112" IsElvisHiddenWireFlags="0" Node="131502392" NodeText="300750224">
+<Points>
+<Item X="189" Y="396"/>
+<Item X="344" Y="396"/>
+<Item X="344" Y="696"/>
+<Item X="430" Y="696"/>
+<Item X="430" Y="666"/>
+<Item X="522" Y="666"/>
+</Points>
+<ElectricalObject HiddenName="0">
+<ModifierInfo>
+<Element NetModifier="&amp;ASCNI_EWB_NET_AUTONAMED">
+<Item Value="" Guid="{846E4343-BF8C-433C-9FD1-80FC124BDAEB}"/>
+</Element>
+</ModifierInfo>
+</ElectricalObject>
+</CIITLinkComp>
+</Item>
+<Item ID="1910000123" Class="CIITLinkComp">
+<CIITLinkComp Class="CIITLinkComp" instID="0" Stretchable="1" Moveable="1" LabelSelectable="1" Selectable="1" LockedPenColor="0" LockedBrushColor="0" Layer="511" ArrowAtSource="0" ArrowAtTarget="0" LineHidden="0" PenColor="255" FgColor="0" BgColor="16777215" Pen-Style="0" Pen-Width="1" Pen-Color="255" Hidden="0" ShowWhenNetSet="0" Connect1="1910000121" Connect2="1910000122" IsElvisHiddenWireFlags="0" Node="300518216" NodeText="300752304">
+<Points>
+<Item X="189" Y="405"/>
+<Item X="326" Y="405"/>
+<Item X="326" Y="702"/>
+<Item X="504" Y="702"/>
+<Item X="504" Y="855"/>
+<Item X="522" Y="855"/>
+</Points>
+<ElectricalObject HiddenName="0">
+<ModifierInfo>
+<Element NetModifier="&amp;ASCNI_EWB_NET_AUTONAMED">
+<Item Value="" Guid="{0CBAF091-63F3-46FF-A631-64B02A36BA7C}"/>
+</Element>
+</ModifierInfo>
+</ElectricalObject>
+</CIITLinkComp>
 </Item>
 </Objects>
 <ReferencedComponents>
@@ -15953,9 +16029,7 @@ THROTTLE_SPEED:long{1}
 <ElectricalObject HiddenName="0">
 <ModifierInfo/>
 </ElectricalObject>
-<ConnectList>
-<Item ID="301049560" Class="CODPinComp"/>
-</ConnectList>
+<ConnectList/>
 </CODPinComp>
 </Item>
 <Item ID="300890944" Class="CIITLinkComp"/>
@@ -15998,20 +16072,15 @@ THROTTLE_SPEED:long{1}
 <ElectricalObject HiddenName="0">
 <ModifierInfo/>
 </ElectricalObject>
-<ConnectList>
-<Item ID="301048328" Class="CIITPinConnectorComp"/>
-</ConnectList>
+<ConnectList/>
 </CODPinComp>
 </Item>
-<Item ID="300895048" Class="CIITLinkComp"/>
 <Item ID="300928048" Class="CODPinComp">
 <CODPinComp Class="CODPinComp" instID="0" Stretchable="1" Moveable="1" LabelSelectable="1" Selectable="1" LockedPenColor="0" LockedBrushColor="0" Layer="511" Text="" Internal="0" CenterX="495" CenterY="855" Mobility="1" Pen-Style="5" Pen-Width="1" Pen-Color="0" Hidden="0">
 <ElectricalObject HiddenName="0">
 <ModifierInfo/>
 </ElectricalObject>
-<ConnectList>
-<Item ID="301047096" Class="CIITPinConnectorComp"/>
-</ConnectList>
+<ConnectList/>
 </CODPinComp>
 </Item>
 <Item ID="300928400" Class="CODPinComp">
@@ -16387,9 +16456,7 @@ THROTTLE_SPEED:long{1}
 <ElectricalObject HiddenName="0">
 <ModifierInfo/>
 </ElectricalObject>
-<ConnectList>
-<Item ID="301087992" Class="CODPinComp"/>
-</ConnectList>
+<ConnectList/>
 </CODPinComp>
 </Item>
 <Item ID="300960616" Class="CODPinComp">
@@ -16412,7 +16479,6 @@ THROTTLE_SPEED:long{1}
 </ConnectList>
 </CODPinComp>
 </Item>
-<Item ID="300891376" Class="CIITLinkComp"/>
 <Item ID="300752304" Class="CODNodeTextComp"/>
 <Item ID="300896128" Class="CIITLinkComp"/>
 <Item ID="300958504" Class="CODPinComp">
@@ -16518,9 +16584,7 @@ THROTTLE_SPEED:long{1}
 <ElectricalObject HiddenName="0">
 <ModifierInfo/>
 </ElectricalObject>
-<ConnectList>
-<Item ID="301087288" Class="CIITPinConnectorComp"/>
-</ConnectList>
+<ConnectList/>
 </CODPinComp>
 </Item>
 <Item ID="300960264" Class="CODPinComp">
@@ -16581,9 +16645,7 @@ THROTTLE_SPEED:long{1}
 <ElectricalObject HiddenName="0">
 <ModifierInfo/>
 </ElectricalObject>
-<ConnectList>
-<Item ID="301088872" Class="CODPinComp"/>
-</ConnectList>
+<ConnectList/>
 </CODPinComp>
 </Item>
 <Item ID="300959208" Class="CODPinComp">
@@ -16606,7 +16668,6 @@ THROTTLE_SPEED:long{1}
 </ConnectList>
 </CODPinComp>
 </Item>
-<Item ID="300978776" Class="CIITLinkComp"/>
 <Item ID="300752616" Class="CODNodeTextComp"/>
 <Item ID="300976184" Class="CIITLinkComp"/>
 <Item ID="300956040" Class="CODPinComp">
@@ -17104,6 +17165,138 @@ THROTTLE_SPEED:long{1}
 <Item ID="301087464" Class="CODPinComp"/>
 <Item ID="301087640" Class="CODPinComp"/>
 <Item ID="301088520" Class="CODPinComp"/>
+<Item ID="1607073968" Class="CODPinComp">
+<CODPinComp Class="CODPinComp" instID="0" Stretchable="1" Moveable="1" LabelSelectable="1" Selectable="1" LockedPenColor="0" LockedBrushColor="0" Layer="511" Text="" Internal="0" CenterX="657" CenterY="108" Mobility="1" Pen-Style="5" Pen-Width="1" Pen-Color="0" Hidden="0">
+<ElectricalObject HiddenName="0">
+<ModifierInfo/>
+</ElectricalObject>
+<ConnectList>
+<Item ID="1607073704" Class="CIITPinConnectorComp"/>
+</ConnectList>
+</CODPinComp>
+</Item>
+<Item ID="1910000001" Class="CODPinComp">
+<CODPinComp Class="CODPinComp" instID="0" Stretchable="1" Moveable="1" LabelSelectable="1" Selectable="1" LockedPenColor="0" LockedBrushColor="0" Layer="511" Text="" Internal="0" CenterX="657" CenterY="243" Mobility="1" Pen-Style="5" Pen-Width="1" Pen-Color="0" Hidden="0">
+<ElectricalObject HiddenName="0">
+<ModifierInfo/>
+</ElectricalObject>
+<ConnectList>
+<Item ID="301085880" Class="CODPinComp"/>
+</ConnectList>
+</CODPinComp>
+</Item>
+<Item ID="1607073704" Class="CIITPinConnectorComp"/>
+<Item ID="1910000002" Class="CIITLinkComp"/>
+<Item ID="1607092184" Class="CODPinComp">
+<CODPinComp Class="CODPinComp" instID="0" Stretchable="1" Moveable="1" LabelSelectable="1" Selectable="1" LockedPenColor="0" LockedBrushColor="0" Layer="511" Text="" Internal="0" CenterX="693" CenterY="108" Mobility="1" Pen-Style="5" Pen-Width="1" Pen-Color="0" Hidden="0">
+<ElectricalObject HiddenName="0">
+<ModifierInfo/>
+</ElectricalObject>
+<ConnectList>
+<Item ID="1607085320" Class="CIITPinConnectorComp"/>
+</ConnectList>
+</CODPinComp>
+</Item>
+<Item ID="1910000003" Class="CODPinComp">
+<CODPinComp Class="CODPinComp" instID="0" Stretchable="1" Moveable="1" LabelSelectable="1" Selectable="1" LockedPenColor="0" LockedBrushColor="0" Layer="511" Text="" Internal="0" CenterX="1071" CenterY="657" Mobility="1" Pen-Style="5" Pen-Width="1" Pen-Color="0" Hidden="0">
+<ElectricalObject HiddenName="0">
+<ModifierInfo/>
+</ElectricalObject>
+<ConnectList>
+<Item ID="1910000005" Class="CODPinComp"/>
+</ConnectList>
+</CODPinComp>
+</Item>
+<Item ID="1910000004" Class="CODPinComp">
+<CODPinComp Class="CODPinComp" instID="0" Stretchable="1" Moveable="1" LabelSelectable="1" Selectable="1" LockedPenColor="0" LockedBrushColor="0" Layer="511" Text="" Internal="0" CenterX="1071" CenterY="657" Mobility="1" Pen-Style="5" Pen-Width="1" Pen-Color="0" Hidden="0">
+<ElectricalObject HiddenName="0">
+<ModifierInfo/>
+</ElectricalObject>
+<ConnectList>
+<Item ID="1910000005" Class="CODPinComp"/>
+</ConnectList>
+</CODPinComp>
+</Item>
+<Item ID="1910000006" Class="CODPinComp">
+<CODPinComp Class="CODPinComp" instID="0" Stretchable="1" Moveable="1" LabelSelectable="1" Selectable="1" LockedPenColor="0" LockedBrushColor="0" Layer="511" Text="" Internal="0" CenterX="1071" CenterY="657" Mobility="1" Pen-Style="5" Pen-Width="1" Pen-Color="0" Hidden="0">
+<ElectricalObject HiddenName="0">
+<ModifierInfo/>
+</ElectricalObject>
+<ConnectList>
+<Item ID="1910000005" Class="CODPinComp"/>
+</ConnectList>
+</CODPinComp>
+</Item>
+<Item ID="1607085320" Class="CIITPinConnectorComp"/>
+<Item ID="1910000005" Class="CODPinComp"/>
+<Item ID="1910000007" Class="CIITLinkComp"/>
+<Item ID="1910000008" Class="CIITLinkComp"/>
+<Item ID="1910000101" Class="CODPinComp">
+<CODPinComp Class="CODPinComp" instID="0" Stretchable="1" Moveable="1" LabelSelectable="1" Selectable="1" LockedPenColor="0" LockedBrushColor="0" Layer="511" Text="" Internal="0" CenterX="189" CenterY="387" Mobility="1" Pen-Style="5" Pen-Width="1" Pen-Color="0" Hidden="0">
+<ElectricalObject HiddenName="0">
+<ModifierInfo/>
+</ElectricalObject>
+<ConnectList>
+<Item ID="301700744" Class="CIITPinConnectorComp"/>
+</ConnectList>
+</CODPinComp>
+</Item>
+<Item ID="1910000102" Class="CODPinComp">
+<CODPinComp Class="CODPinComp" instID="0" Stretchable="1" Moveable="1" LabelSelectable="1" Selectable="1" LockedPenColor="0" LockedBrushColor="0" Layer="511" Text="" Internal="0" CenterX="288" CenterY="198" Mobility="1" Pen-Style="5" Pen-Width="1" Pen-Color="0" Hidden="0">
+<ElectricalObject HiddenName="0">
+<ModifierInfo/>
+</ElectricalObject>
+<ConnectList>
+<Item ID="301088872" Class="CODPinComp"/>
+</ConnectList>
+</CODPinComp>
+</Item>
+<Item ID="301700744" Class="CIITPinConnectorComp"/>
+<Item ID="1910000103" Class="CIITLinkComp"/>
+<Item ID="1910000111" Class="CODPinComp">
+<CODPinComp Class="CODPinComp" instID="0" Stretchable="1" Moveable="1" LabelSelectable="1" Selectable="1" LockedPenColor="0" LockedBrushColor="0" Layer="511" Text="" Internal="0" CenterX="189" CenterY="396" Mobility="1" Pen-Style="5" Pen-Width="1" Pen-Color="0" Hidden="0">
+<ElectricalObject HiddenName="0">
+<ModifierInfo/>
+</ElectricalObject>
+<ConnectList>
+<Item ID="301696872" Class="CIITPinConnectorComp"/>
+</ConnectList>
+</CODPinComp>
+</Item>
+<Item ID="1910000112" Class="CODPinComp">
+<CODPinComp Class="CODPinComp" instID="0" Stretchable="1" Moveable="1" LabelSelectable="1" Selectable="1" LockedPenColor="0" LockedBrushColor="0" Layer="511" Text="" Internal="0" CenterX="522" CenterY="666" Mobility="1" Pen-Style="5" Pen-Width="1" Pen-Color="0" Hidden="0">
+<ElectricalObject HiddenName="0">
+<ModifierInfo/>
+</ElectricalObject>
+<ConnectList>
+<Item ID="301049560" Class="CODPinComp"/>
+</ConnectList>
+</CODPinComp>
+</Item>
+<Item ID="301696872" Class="CIITPinConnectorComp"/>
+<Item ID="1910000113" Class="CIITLinkComp"/>
+<Item ID="1910000121" Class="CODPinComp">
+<CODPinComp Class="CODPinComp" instID="0" Stretchable="1" Moveable="1" LabelSelectable="1" Selectable="1" LockedPenColor="0" LockedBrushColor="0" Layer="511" Text="" Internal="0" CenterX="189" CenterY="405" Mobility="1" Pen-Style="5" Pen-Width="1" Pen-Color="0" Hidden="0">
+<ElectricalObject HiddenName="0">
+<ModifierInfo/>
+</ElectricalObject>
+<ConnectList>
+<Item ID="301696344" Class="CIITPinConnectorComp"/>
+</ConnectList>
+</CODPinComp>
+</Item>
+<Item ID="1910000122" Class="CODPinComp">
+<CODPinComp Class="CODPinComp" instID="0" Stretchable="1" Moveable="1" LabelSelectable="1" Selectable="1" LockedPenColor="0" LockedBrushColor="0" Layer="511" Text="" Internal="0" CenterX="522" CenterY="855" Mobility="1" Pen-Style="5" Pen-Width="1" Pen-Color="0" Hidden="0">
+<ElectricalObject HiddenName="0">
+<ModifierInfo/>
+</ElectricalObject>
+<ConnectList>
+<Item ID="301087992" Class="CODPinComp"/>
+</ConnectList>
+</CODPinComp>
+</Item>
+<Item ID="301696344" Class="CIITPinConnectorComp"/>
+<Item ID="1910000123" Class="CIITLinkComp"/>
 </ReferencedComponents>
 </CODComposite>
 </Components>
@@ -33452,7 +33645,7 @@ aDAC1in [1] 2 3 4 aDAC1
 </Item>
 </Attributes>
 <Nodes>
-<Item/>
+<Item CiID="300517784"/>
 </Nodes>
 </CiPort>
 </Item>
@@ -33504,7 +33697,7 @@ aDAC1in [1] 2 3 4 aDAC1
 </Item>
 </Attributes>
 <Nodes>
-<Item/>
+<Item CiID="131502392"/>
 </Nodes>
 </CiPort>
 </Item>
@@ -33556,7 +33749,7 @@ aDAC1in [1] 2 3 4 aDAC1
 </Item>
 </Attributes>
 <Nodes>
-<Item/>
+<Item CiID="300518216"/>
 </Nodes>
 </CiPort>
 </Item>
@@ -35511,7 +35704,7 @@ aDAC1in [1] 2 3 4 aDAC1
 </Item>
 </Attributes>
 <Nodes>
-<Item/>
+<Item CiID="131502392"/>
 </Nodes>
 </CiPort>
 </Item>
